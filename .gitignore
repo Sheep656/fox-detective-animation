@@ -1,0 +1,35 @@
+# Blender backups and temporary files
+*.blend1
+*.blend2
+*.blend@
+*.blend~
+*.bphys
+*.bvh
+*.cache
+*.tmp
+*.temp
+__pycache__/
+*.py[cod]
+
+# Render and simulation outputs
+renders/*
+!renders/README.md
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.exr
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.DS_Store
+Thumbs.db
